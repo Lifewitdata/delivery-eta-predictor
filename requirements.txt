@@ -1,0 +1,15 @@
+# Delivery ETA Predictor — pinned versions actually tested (Python 3.12, Dec 2026)
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+streamlit==1.68.0
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+joblib==1.6.0
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0

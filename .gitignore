@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data — download it (see data/README.md), do not commit it
+data/raw/*.csv
+data/raw/*.zip
+
+# Streamlit
+.streamlit/
+
+# CatBoost training logs (created on every run)
+catboost_info/

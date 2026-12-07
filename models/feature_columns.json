@@ -1,0 +1,21 @@
+[
+  "distance_km",
+  "same_state",
+  "max_weight_g",
+  "total_weight_g",
+  "total_volume_cm3",
+  "total_freight",
+  "freight_per_item",
+  "n_items",
+  "n_sellers",
+  "seller_prev_handover",
+  "seller_prev_late",
+  "seller_prev_n",
+  "purchase_dow",
+  "purchase_hour",
+  "purchase_month",
+  "est_window_days",
+  "sale_period",
+  "customer_state_code",
+  "seller_state_code"
+]
